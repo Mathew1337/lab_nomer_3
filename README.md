@@ -33,6 +33,8 @@ queue.enqueue("Позвонить маме", "Низкий") # ID: 3
 queue.remove_by_id(2)
 Вывод: Задача 2 удалена
 
+
+```
 Все методы класса TaskQueue
 Метод	Описание	Сложность
 enqueue(description, priority)	Добавить задачу	O(1)
